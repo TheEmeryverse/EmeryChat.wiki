@@ -4,6 +4,8 @@ By default, all tools are disabled.
 
 All configuration happens via docker environmental variables. There are a lot of variables, especially as tools are enabled. The easiest way to configure EmeryChat is through the use of a .env file. [Example](https://github.com/TheEmeryverse/EmeryChat/blob/main/example.env).
 
+**Please note, all values with spaces and commas (that aren't explicitly needed for lists) need to be in " ".**
+
 Starting with the essentials:
 
 * `MODEL_NAME=Emery`
