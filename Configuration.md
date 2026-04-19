@@ -30,7 +30,7 @@ Next, we will move onto tools. Each tool needs to be enabled individually with a
 
 Some tools require additional configuration. Please look up each service and get it set up and functioning in order for it to work with EmeryChat. EmeryChat does NOT contain any of these tools built in, such as SearXNG.
 
-## Google Calendar:
+### Google Calendar:
 
 Requires a valid token.json file generated using Google Studio. To generate, create an API key for Google Calendar using Google Studio. Place the credentials.json file you generate in a directory and run this script in it:
 
@@ -50,7 +50,7 @@ This script will open a web browser where you can then generate the token.json.
 
 **token.json MUST be placed in the directory where you will build the docker image.**
 
-### Environmental variables:
+**Environmental variables:**
 * `ENABLE_CALENDAR=true` Enables the calendar tool.
 * `GOOGLE_CALENDAR_IDS=primary` Tells the tool which calendar to pull. To find the names of your calendars, run this command in the same directory of your token.json file:
 `curl "https://www.googleapis.com/calendar/v3/users/me/calendarList" -H "Authorization: Bearer YOUR_ACCESS_TOKEN"`<br></br>
