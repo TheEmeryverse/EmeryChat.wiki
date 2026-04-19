@@ -17,7 +17,7 @@ All configuration happens via docker environmental variables. There are a lot of
 * `USER_NAME=User` - What is your name?
 * `USER_GENDER=Male` - What is your gender?
 * `USER_BIRTHDAY="January 1, 2000"` - What is your birthday?
-* `USER_FAMILY="Wife, Jessica, born June 7 1999. Son, Adam, born August 18 2022."` - Who is important to you? The assistant will remind you of upcoming birthdays, and giving it some information will make it generate responses more helpful and relevant.** EmeryChat collects NO information about you on anything but your OWN system.**
+* `USER_FAMILY="Wife, Jessica, born June 7 1999. Son, Adam, born August 18 2022."` - Who is important to you? The assistant will remind you of upcoming birthdays, and giving it some information will make it generate responses more helpful and relevant. **EmeryChat collects NO information about you on anything but your OWN system.**
 * `USER_LOCATION="New York City, NY"` - Where are you?
 * `USER_TIMEZONE="America/New York"` - What is your timezone?
 * `USER_PROFESSION="AI Enthusiast"` - What job will you have?
