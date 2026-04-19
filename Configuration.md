@@ -20,7 +20,7 @@ All configuration happens via docker environmental variables. There are a lot of
 * `USER_FAMILY="Wife, Jessica, born June 7 1999. Son, Adam, born August 18 2022."` - Who is important to you? The assistant will remind you of upcoming birthdays, and giving it some information will make it generate responses more helpful and relevant. **EmeryChat collects NO information about you on anything but your OWN system.**
 * `USER_LOCATION="New York City, NY"` - Where are you?
 * `USER_TIMEZONE="America/New York"` - What is your timezone?
-* `USER_PROFESSION="AI Enthusiast"` - What job will you have?
+* `USER_PROFESSION="AI Enthusiast"` - What job do you have?
 
 By giving it a basic bio of yourself, Emery is better able to use tools, generate responses, and give you information that is relevant for you. For example, it can look at the weather for the day and tailor responses about clothing recommendations based on if you work outside. It could also find new movies for you, and recommend one you can watch with your family. It can present news that is relevant to your work, etc.
 
