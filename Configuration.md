@@ -30,7 +30,9 @@ Next, we will move onto tools. Each tool needs to be enabled individually with a
 
 Some tools require additional configuration. Please look up each service and get it set up and functioning in order for it to work with EmeryChat. EmeryChat does NOT contain any of these tools built in, such as SearXNG.
 
-* Google Calendar: Requires a valid token.json file generated using Google Studio. To generate, create an API key for Google Calendar using Google Studio. Place the credentials.json file you generate in a directory and run this script in it:
+## Google Calendar:
+
+Requires a valid token.json file generated using Google Studio. To generate, create an API key for Google Calendar using Google Studio. Place the credentials.json file you generate in a directory and run this script in it:
 
 `from google_auth_oauthlib.flow import InstalledAppFlow`<br></br>
 `import json`<br></br>
