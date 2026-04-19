@@ -1,4 +1,4 @@
-# How to configure:
+# How to configure
 
 By default, all tools are disabled.
 
@@ -6,7 +6,7 @@ All configuration happens via docker environmental variables. There are a lot of
 
 **Please note, all values with spaces and commas (that aren't explicitly needed for lists) need to be in " ".**
 
-## Starting with the essentials:
+## Starting with the essentials
 
 * `MODEL_NAME=Emery` - What is your assistant's name?
 * `TELEGRAM_TOKEN=YOUR_TELEGRAM_TOKEN` - Your Telegram token, created by chatting with @BotFather, Telegram's bot creation tool.
@@ -30,7 +30,7 @@ Next, we will move onto tools. Each tool needs to be enabled individually with a
 
 Some tools require additional configuration. Please look up each service and get it set up and functioning in order for it to work with EmeryChat. EmeryChat does NOT contain any of these tools built in, such as SearXNG.
 
-### Google Calendar:
+### Google Calendar
 
 Requires a valid token.json file generated using Google Studio. To generate, create an API key for Google Calendar using Google Studio. Place the credentials.json file you generate in a directory and run this script in it:
 
